@@ -11,9 +11,12 @@ into sessions. Deploys are GitHub Pages, so a push to `main` IS the deploy.
 
   The 9 other Gamma downloads that promised the free trial were corrected in Gamma the same day (also AI coach, cycle based plan, reverse T3 and 35+ wording). Their health claims still need the full rewrite.
 
+- Dec 28 2026: **THIRD SET OF FULL GUIDES.** `3-lifts-pcos`, `4-lifts-cardio-ir` (now titled "Weights or cardio for insulin resistance?", same address) and `glp1-off-ramp`, each with a checklist at `/<slug>/checklist/` that replaces its Gamma download. DO NOT bring back the claims that cardio worsens PCOS, insulin resistance or belly fat, or that lifting beats cardio: the 2023 PCOS guideline and a 2026 review of 37 trials found no best type of exercise, and a review of 84 trials ranked vigorous cardio among the best for visceral fat. `pcos-belly-fat` said the opposite and was corrected.
+  STILL TO FIX: `5-signs-insulin-resistance` recommends fasting insulin, which clashes with `lab-panel`; the old off ramp Gamma file still offers a 14 day free trial; the belly fat Gamma file is unchecked for cardio claims.
+
 - Dec 28 2026: **THREE MORE SIGN-UP PAGES BECAME FULL GUIDES.** `pcos-fertility`, `247am-wakeup` and `pcos-and-thyroid`, each with a one page checklist at `/<slug>/checklist/` that replaces its Gamma download. The old downloads overclaimed: food as "the treatment" for fertility, night waking as "a hormone problem", diet and brazil nuts for Hashimoto's. DO NOT bring back the claim that 3am waking is usually cortisol or blood sugar; no good evidence was found for it. Sign 2 of `5-signs-insulin-resistance` said the same and is now about snoring and unrefreshing sleep.
 
-  STILL SHORT: 3-daily-habits-pcos, 3-lifts-pcos, 4-lifts-cardio-ir, glp1-muscle-protocol, glp1-off-ramp.
+  STILL SHORT: 3-daily-habits-pcos, glp1-muscle-protocol.
 
 - Dec 28 2026: **GOOGLE WAS GETTING TWO ADDRESSES FOR EVERY GUIDE.** Canonicals, og:url, structured data, internal links and the sitemap all used `/slug`, while GitHub Pages redirects that to `/slug/`. Everything now uses `/slug/`. KEEP THE TRAILING SLASH on any new guide, in all five places. Canonicals added to privacy.html, privacy/ (points at privacy.html), coaches.html and whoop-integration.html. Search Console, 27 Sep to 26 Dec 2026: 752 impressions, 14 clicks, almost all brand searches; no sitemap had ever been submitted.
 
