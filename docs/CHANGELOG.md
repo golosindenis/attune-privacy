@@ -9,7 +9,11 @@ into sessions. Deploys are GitHub Pages, so a push to `main` IS the deploy.
 
   Their forms no longer open the Gamma downloads. Those promised a 14 day free trial (removed Oct 3 2026) and contradicted current guidance (routine reverse T3 and fasting insulin, no oats with PCOS, overstated snack protein). They open one page checklists at `/<slug>/checklist/`, styled by `lead/checklist.css`, noindex and left out of the sitemap on purpose.
 
-  STILL OPEN: 9 of the other 11 Gamma downloads promise the free trial (all except glp1-off-ramp and pcos-belly-fat). Several claim cycle based training and glp1-muscle-protocol says AI Coach.
+  The 9 other Gamma downloads that promised the free trial were corrected in Gamma the same day (also AI coach, cycle based plan, reverse T3 and 35+ wording). Their health claims still need the full rewrite.
+
+- Dec 28 2026: **THREE MORE SIGN-UP PAGES BECAME FULL GUIDES.** `pcos-fertility`, `247am-wakeup` and `pcos-and-thyroid`, each with a one page checklist at `/<slug>/checklist/` that replaces its Gamma download. The old downloads overclaimed: food as "the treatment" for fertility, night waking as "a hormone problem", diet and brazil nuts for Hashimoto's. DO NOT bring back the claim that 3am waking is usually cortisol or blood sugar; no good evidence was found for it. Sign 2 of `5-signs-insulin-resistance` said the same and is now about snoring and unrefreshing sleep.
+
+  STILL SHORT: 3-daily-habits-pcos, 3-lifts-pcos, 4-lifts-cardio-ir, glp1-muscle-protocol, glp1-off-ramp.
 
 - Dec 28 2026: **GOOGLE WAS GETTING TWO ADDRESSES FOR EVERY GUIDE.** Canonicals, og:url, structured data, internal links and the sitemap all used `/slug`, while GitHub Pages redirects that to `/slug/`. Everything now uses `/slug/`. KEEP THE TRAILING SLASH on any new guide, in all five places. Canonicals added to privacy.html, privacy/ (points at privacy.html), coaches.html and whoop-integration.html. Search Console, 27 Sep to 26 Dec 2026: 752 impressions, 14 clicks, almost all brand searches; no sitemap had ever been submitted.
 
