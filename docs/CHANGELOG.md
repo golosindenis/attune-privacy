@@ -5,6 +5,12 @@ into sessions. Deploys are GitHub Pages, so a push to `main` IS the deploy.
 
 ---
 
+- Dec 28 2026: **THREE SIGN-UP PAGES BECAME FULL GUIDES.** `pcos-breakfast-fix`, `lab-panel` and `glp1-snack-guide` had about 140 words each, so Google had nothing to rank. Now about 1,000 words each, every health claim sourced in the text, same addresses, same MailerLite groups.
+
+  Their forms no longer open the Gamma downloads. Those promised a 14 day free trial (removed Oct 3 2026) and contradicted current guidance (routine reverse T3 and fasting insulin, no oats with PCOS, overstated snack protein). They open one page checklists at `/<slug>/checklist/`, styled by `lead/checklist.css`, noindex and left out of the sitemap on purpose.
+
+  STILL OPEN: 9 of the other 11 Gamma downloads promise the free trial (all except glp1-off-ramp and pcos-belly-fat). Several claim cycle based training and glp1-muscle-protocol says AI Coach.
+
 - Dec 28 2026: **GOOGLE WAS GETTING TWO ADDRESSES FOR EVERY GUIDE.** Canonicals, og:url, structured data, internal links and the sitemap all used `/slug`, while GitHub Pages redirects that to `/slug/`. Everything now uses `/slug/`. KEEP THE TRAILING SLASH on any new guide, in all five places. Canonicals added to privacy.html, privacy/ (points at privacy.html), coaches.html and whoop-integration.html. Search Console, 27 Sep to 26 Dec 2026: 752 impressions, 14 clicks, almost all brand searches; no sitemap had ever been submitted.
 
   Each guide and /guides/ got an outlined App Store block (`.lm-app` in lead.css), tracked as `click_download` with location `guide_<slug>`. Outlined on purpose so the email form stays the main action. The three long guides' form fields were falling back to plain white browser boxes; styled in article.css.
