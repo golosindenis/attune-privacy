@@ -54,6 +54,15 @@
 }
 .art-offer-sub{font-size:15px;color:#CFC6D6;margin-bottom:22px}
 .art-offer form{background:none;border:none;padding:0}
+/* Same fields as .lm-card in lead.css. That class is not on these forms, so
+   without this the boxes fall back to the browser's plain white ones. */
+.art-offer input[type=text],.art-offer input[type=email]{
+  width:100%;padding:14px 16px;margin-bottom:12px;border-radius:11px;font-size:15px;font-family:inherit;
+  background:var(--field);border:1px solid var(--field-border);color:var(--text);transition:border-color .2s,box-shadow .2s;
+}
+.art-offer input.lm-hp{width:1px;padding:0;margin:0}
+.art-offer input::placeholder{color:#8A7E90}
+.art-offer input:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px rgba(255,77,106,0.14)}
 
 .art-disc{
   margin-top:44px;padding-top:22px;border-top:1px solid var(--border);

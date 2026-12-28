@@ -5,6 +5,10 @@ into sessions. Deploys are GitHub Pages, so a push to `main` IS the deploy.
 
 ---
 
+- Dec 28 2026: **GOOGLE WAS GETTING TWO ADDRESSES FOR EVERY GUIDE.** Canonicals, og:url, structured data, internal links and the sitemap all used `/slug`, while GitHub Pages redirects that to `/slug/`. Everything now uses `/slug/`. KEEP THE TRAILING SLASH on any new guide, in all five places. Canonicals added to privacy.html, privacy/ (points at privacy.html), coaches.html and whoop-integration.html. Search Console, 27 Sep to 26 Dec 2026: 752 impressions, 14 clicks, almost all brand searches; no sitemap had ever been submitted.
+
+  Each guide and /guides/ got an outlined App Store block (`.lm-app` in lead.css), tracked as `click_download` with location `guide_<slug>`. Outlined on purpose so the email form stays the main action. The three long guides' form fields were falling back to plain white browser boxes; styled in article.css.
+
 - Sep 17 2026 (commit `96ad2b3`) — **THE FIRST SCREEN CARRIED A CLAIM AND A DOWNLOAD BUTTON WITH NO OUTSIDE VALIDATION.** The only review on the page, Daisy's five star App Store quote, sat below three full sections, so nothing on first paint told a visitor that anyone else had used the app. Added a `.hero-proof` block directly under the hero buttons: five stars, one verbatim sentence from that review ("As someone with PCOS this finally feels like it was built for me."), and the attribution. Cormorant italic so it reads as a pull quote rather than a badge; fades in at 0.9s behind the buttons; scales to 19px under the 900px breakpoint.
 
   DELIBERATE, do not "fix" either back. (1) ONE SENTENCE, not the whole review: the full paragraph in the hero buried the download button. Daisy's words are unedited, just trimmed. (2) THE FULL REVIEW STAYS in the testimonial section further down, so the quote appears twice on purpose. Cutting the lower section was offered and not taken.

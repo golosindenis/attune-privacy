@@ -61,3 +61,16 @@ body::after{
   .lm-grid{grid-template-columns:1fr;gap:34px}
   .lm-aside{order:-1;max-width:320px}
 }
+
+/* App Store block on the guide pages. Outlined on purpose: the email form stays
+   the main action on the page and this is the second one. */
+.lm-app{margin-top:28px;border:1px solid var(--border);border-radius:18px;padding:22px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between}
+.lm-app-title{font-weight:600;font-size:16.5px;line-height:1.35;margin-bottom:4px}
+.lm-app p{font-size:14.5px;color:#CFC6D6}
+.lm-app-btn{flex-shrink:0;border:1px solid var(--pink);border-radius:12px;padding:12px 18px;font-size:15px;font-weight:600;color:var(--text);text-decoration:none;transition:background .2s}
+.lm-app-btn:hover{background:rgba(255,77,106,0.14)}
+.lm-app-btn:focus-visible{outline:2px solid var(--pink-soft);outline-offset:3px}
+@media(max-width:560px){
+  .lm-app{flex-direction:column;align-items:stretch}
+  .lm-app-btn{text-align:center;padding:14px 18px}
+}
