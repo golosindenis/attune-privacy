@@ -5,6 +5,8 @@ into sessions. Deploys are GitHub Pages, so a push to `main` IS the deploy.
 
 ---
 
+- Jan 1 2027: **FREE WORKOUTS PAGE** at `/free-workouts/`: 15 minutes with no equipment, 20 minutes with dumbbells, first day on the gym machines. Written steps, no email, Download Attune after each. Linked from the guides list and the sitemap; guide pages not touched. Written steps only, because nobody has confirmed who owns the app's exercise videos.
+
 - Dec 28 2026: **THREE SIGN-UP PAGES BECAME FULL GUIDES.** `pcos-breakfast-fix`, `lab-panel` and `glp1-snack-guide` had about 140 words each, so Google had nothing to rank. Now about 1,000 words each, every health claim sourced in the text, same addresses, same MailerLite groups.
 
   Their forms no longer open the Gamma downloads. Those promised a 14 day free trial (removed Oct 3 2026) and contradicted current guidance (routine reverse T3 and fasting insulin, no oats with PCOS, overstated snack protein). They open one page checklists at `/<slug>/checklist/`, styled by `lead/checklist.css`, noindex and left out of the sitemap on purpose.
